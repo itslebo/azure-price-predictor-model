@@ -49,4 +49,3 @@ You need an Azure Machine Learning workspace with the dataset registered as a da
 1. Split the data into training and test sets.
 2. Build a scikit-learn pipeline with one-hot encoding.
 3. Train a baseline model, then compare an improved one against it.
-# azure-price-predictor-model
